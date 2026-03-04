@@ -1,0 +1,18 @@
+<?php
+// Program menentukan kategori usia seseorang
+
+// variabel umur seseorang
+$umur = 16;
+
+// menentukan kategori usia
+if ($umur < 13) {
+    $kategori = "Anak";
+} elseif ($umur >= 13 && $umur <= 17) {
+    $kategori = "Remaja";
+} else {
+    $kategori = "Dewasa";
+}
+
+// menampilkan hasil
+echo "Usia anda adalah $umur tahun, kategori anda: $kategori";
+?>

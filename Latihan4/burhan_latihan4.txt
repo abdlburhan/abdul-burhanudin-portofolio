@@ -1,0 +1,45 @@
+<?php
+
+//No.1
+$vrbl1 = 20;
+echo "1. Variabel = " . $vrbl1 . "\n";
+
+//No.2
+$vrbl2 = 3.14;
+echo "2. Variabel = " . $vrbl2 . "\n";
+
+//No.3
+$vrbl3 = "Pemrograman Berbasis Web";
+echo "3. Variabel = " . $vrbl3 . "\n";
+
+//No.4
+$vrbl4 = true;
+echo "4. Variabel = " . $vrbl4 . "\n";
+
+//No.5
+$vrbl5 = ["abdul","burhan","udin"];
+echo "5. Variabel = " . $vrbl5[2] . "\n";
+
+//No.6
+class mobil{
+public $merk;
+public $tahun;
+
+function __construct($merk, $tahun) {
+    $this->merk = $merk;
+    $this->tahun = $tahun;
+}
+function get_merk() {
+    return $this->merk;
+}
+function get_tahun() {
+    return $this->tahun;
+}
+}
+
+$dealer = new mobil ("inova", "2030");
+echo "6. class Mobil =\n";
+echo "      - Merk mobil  = " . $dealer->get_merk();
+echo "\n";
+echo "      - Tahun mobil = " . $dealer->get_tahun();
+?>

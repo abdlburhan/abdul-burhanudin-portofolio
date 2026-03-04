@@ -1,0 +1,13 @@
+<?php
+if($_SERVER["REQUEST_METHOD"]=="POST"){
+    $nama = $_POST['nama'];
+    $email = $_POST['email'];
+    $subjek = $_POST['subjek'];
+    $pesan = $_POST['pesan'];
+    
+    $kepada = "emailanda@example.com"; //ganti email Anda
+    mail($kepada, $subjek, $pesan, "From: $email");
+    
+    echo "<script>alert('Pesan berhasil dikirim!'); window.location='kontak.html';</script>";
+}
+?>

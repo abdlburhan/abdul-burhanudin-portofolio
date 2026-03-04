@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdul Burhanudin | Personal Website</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        
+        .hero-photo {
+            transition: all 0.4s ease;
+        }
+        .hero-photo:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 60px -10px rgb(56 189 248);
+        }
+        
+        .logo-img {
+            height: 42px;
+            transition: transform 0.3s ease;
+        }
+        .logo-img:hover {
+            transform: scale(1.08);
+        }
+    </style>
+</head>
+<body class="bg-zinc-950 text-zinc-100 min-h-screen">
+
+    <!-- NAVBAR PAKE LOGO -->
+    <nav class="sticky top-0 bg-zinc-950 border-b border-zinc-800 z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            
+            <!-- <<< LOGO IMAGE DI SINI >>> -->
+            <a href="index.html">
+                <img src="logo.png" alt="Logo Abdul Burhanudin" class="logo-img">
+            </a>
+            <!-- 
+                Cara pakai:
+                1. Masukkan file logo kamu ke folder website (nama file harus "logo.png")
+                2. Kalau nama filenya beda (misal logo.jpg atau mylogo.svg), ganti "logo.png" jadi nama yang benar
+                3. Logo otomatis clickable balik ke Home
+            -->
+
+            <div class="flex gap-8 text-sm font-medium">
+                <a href="index.html" class="hover:text-sky-400 transition-colors">Home</a>
+                <a href="about.html" class="hover:text-sky-400 transition-colors">About Me</a>
+                <a href="materi1.html" class="hover:text-sky-400 transition-colors">Pemrograman Web</a>
+                <a href="kontak.html" class="hover:text-sky-400 transition-colors">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO (tetap sama) -->
+    <section class="max-w-4xl mx-auto px-6 pt-24 pb-20 flex flex-col items-center text-center">
+        <img src="foto.jpg" alt="Foto Profil Abdul Burhanudin" 
+             class="hero-photo w-72 h-72 md:w-80 md:h-80 object-cover rounded-full border-8 border-zinc-800 shadow-2xl shadow-sky-500/30">
+
+        <h1 class="mt-10 text-5xl md:text-6xl font-bold leading-tight">
+            Selamat Datang di Website<br>Pribadi Saya
+        </h1>
+
+        <p class="mt-6 text-2xl text-sky-400 font-medium">
+            Halo, saya <span class="text-white">Abdul Burhanudin</span>
+        </p>
+
+        <p class="mt-6 max-w-2xl text-lg text-zinc-300 leading-relaxed">
+            Mahasiswa Informatika semester 4 di Universitas Singaperbangsa Karawang. 
+            Sedang mengasah skill pengembangan web dan terus belajar teknologi terbaru.
+        </p>
+
+        <div class="mt-10 flex flex-col sm:flex-row gap-4">
+            <a href="about.html" 
+               class="bg-sky-500 hover:bg-sky-400 transition px-10 py-4 rounded-3xl font-semibold text-lg shadow-lg shadow-sky-500/30">
+                Tentang Saya
+            </a>
+            <a href="kontak.html" 
+               class="border-2 border-zinc-400 hover:border-white hover:text-white transition px-10 py-4 rounded-3xl font-semibold text-lg">
+                Hubungi Saya
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-10 text-center text-zinc-500 text-sm mt-auto">
+        © 2026 Abdul Burhanudin • UTS PBW
+    </footer>
+
+    <script>
+        tailwind.config = {
+            content: [],
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</body>
+</html>

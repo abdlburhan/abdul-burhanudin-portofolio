@@ -1,0 +1,32 @@
+<?php
+// Array daftar nama buah
+$buah = ["Apel", "Mangga", "Anggur", "Pisang", "Alpukat", "Jeruk"];
+
+// Menampilkan semua nama buah
+echo "Daftar Nama Buah:<br>";
+foreach ($buah as $nama) {
+    echo "- $nama<br>";
+}
+
+// Fungsi untuk mencari nama yang diawali dengan huruf tertentu
+function cariNamaDenganHuruf($array, $huruf) {
+    $hasil = array_filter($array, function($nama) use ($huruf) {
+        return stripos($nama, $huruf) === 0;
+    });
+    return $hasil;
+}
+
+// Huruf yang dicari
+$hurufDicari = "A";
+$hasilPencarian = cariNamaDenganHuruf($buah, $hurufDicari);
+
+// Menampilkan hasil pencarian
+echo "<br>Nama buah yang diawali dengan huruf '$hurufDicari':<br>";
+if (!empty($hasilPencarian)) {
+    foreach ($hasilPencarian as $nama) {
+        echo "- $nama<br>";
+    }
+} else {
+    echo "Tidak ada buah dengan huruf '$hurufDicari'.";
+}
+?>

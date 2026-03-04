@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdul Burhanudin | About Me</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass {
+            background: rgba(30, 41, 59, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(56, 189, 248, 0.15);
+        }
+        .neon-glow {
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.25);
+        }
+        .card-hover:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 25px 50px -12px rgba(56, 189, 248, 0.2);
+            border-color: rgba(56, 189, 248, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-b from-zinc-950 via-zinc-900 to-zinc-950 text-zinc-100 min-h-screen">
+
+    <!-- NAVBAR -->
+    <nav class="sticky top-0 z-50 bg-zinc-950/80 backdrop-blur-md border-b border-zinc-800/50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html">
+                <img src="logo.png" alt="Logo Abdul Burhanudin" class="h-10 md:h-12 transition-transform hover:scale-105">
+            </a>
+            <div class="flex gap-8 md:gap-10 text-sm md:text-base font-medium">
+                <a href="index.html" class="hover:text-sky-400 transition-colors">Home</a>
+                <a href="about.html" class="text-sky-400 font-semibold">About Me</a>
+                <a href="materi1.html" class="hover:text-sky-400 transition-colors">Pemrograman Web</a>
+                <a href="kontak.html" class="hover:text-sky-400 transition-colors">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO / ABOUT SECTION -->
+    <section class="max-w-6xl mx-auto px-6 py-16 md:py-24">
+        <div class="text-center mb-16">
+            <h1 class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-sky-400 to-blue-500 bg-clip-text text-transparent">
+                About Me
+            </h1>
+            <p class="mt-4 text-zinc-400 max-w-2xl mx-auto">
+                Mahasiswa Informatika yang sedang jatuh cinta dengan dunia web development
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <!-- Foto + Intro -->
+            <div class="order-2 md:order-1">
+                <div class="glass rounded-3xl p-8 neon-glow">
+                    <h2 class="text-2xl md:text-3xl font-semibold mb-6 text-sky-300">Halo, saya Abdul Burhanudin</h2>
+                    <p class="text-lg text-zinc-300 leading-relaxed mb-6">
+                        Mahasiswa Informatika semester 4 di <span class="text-sky-400">Universitas Singaperbangsa Karawang</span>. 
+                        Saat ini fokus mendalami <strong>Full-Stack Web Development</strong> dengan semangat belajar teknologi baru setiap hari.
+                    </p>
+                    <p class="text-lg text-zinc-300 leading-relaxed">
+                        Website pribadi ini saya buat sebagai portofolio, catatan perjalanan, dan showcase skill serta pengalaman saya di dunia teknologi.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Foto Profil -->
+            <div class="order-1 md:order-2 flex justify-center">
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-br from-sky-500/30 to-blue-600/20 rounded-3xl blur-2xl"></div>
+                    <img 
+                        src="foto.jpg" 
+                        alt="Abdul Burhanudin" 
+                        class="relative rounded-3xl border-4 border-sky-500/30 shadow-2xl shadow-sky-500/20 object-cover w-80 md:w-96 h-auto"
+                    >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="py-20 bg-zinc-900/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <h3 class="text-3xl font-bold text-center mb-12 text-sky-300">My Skills</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="glass rounded-3xl p-8 text-center card-hover transition-all duration-300">
+                    <span class="text-5xl mb-4 block">🗄️</span>
+                    <h4 class="text-xl font-semibold mb-3">Database</h4>
+                    <p class="text-zinc-400">MySQL • SQL Server • Database Design</p>
+                </div>
+                <div class="glass rounded-3xl p-8 text-center card-hover transition-all duration-300">
+                    <span class="text-5xl mb-4 block">⚙️</span>
+                    <h4 class="text-xl font-semibold mb-3">Back-End</h4>
+                    <p class="text-zinc-400">PHP • Laravel (on learning)</p>
+                </div>
+                <div class="glass rounded-3xl p-8 text-center card-hover transition-all duration-300">
+                    <span class="text-5xl mb-4 block">🎨</span>
+                    <h4 class="text-xl font-semibold mb-3">Front-End</h4>
+                    <p class="text-zinc-400">HTML • CSS • JavaScript • Tailwind CSS</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PENGALAMAN -->
+    <section class="py-20">
+        <div class="max-w-5xl mx-auto px-6">
+            <h3 class="text-3xl font-bold text-center mb-12 text-sky-300">Pengalaman</h3>
+            <div class="space-y-8">
+                <!-- Pengalaman 1 -->
+                <div class="glass rounded-3xl p-8 card-hover transition-all duration-400">
+                    <div class="flex items-start gap-6">
+                        <div class="text-6xl">🏛️</div>
+                        <div>
+                            <h4 class="text-xl font-semibold text-sky-400">Demisioner Anggota Kastrat-Sospol</h4>
+                            <p class="text-sm text-zinc-500 mt-1">BEM Fasilkom UNSIKA • Kabinet ArthaChara • 2025-2026</p>
+                            <p class="mt-4 text-zinc-300 leading-relaxed">
+                                Bertanggung jawab atas kajian strategis politik dan sosial kemahasiswaan. Mengorganisir diskusi publik, advokasi hak-hak mahasiswa, serta berbagai kegiatan sosial-politik di lingkungan kampus.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pengalaman 2 -->
+                <div class="glass rounded-3xl p-8 card-hover transition-all duration-400">
+                    <div class="flex items-start gap-6">
+                        <div class="text-6xl">💼</div>
+                        <div>
+                            <h4 class="text-xl font-semibold text-sky-400">Magang Web Developer</h4>
+                            <p class="text-sm text-zinc-500 mt-1">PT XYZ • 2025</p>
+                            <p class="mt-4 text-zinc-300 leading-relaxed">
+                                Membuat website company profile berbasis PHP & MySQL. Bertanggung jawab penuh pada pengembangan backend serta integrasi database.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pengalaman 3 -->
+                <div class="glass rounded-3xl p-8 card-hover transition-all duration-400">
+                    <div class="flex items-start gap-6">
+                        <div class="text-6xl">👥</div>
+                        <div>
+                            <h4 class="text-xl font-semibold text-sky-400">Anggota Internal</h4>
+                            <p class="text-sm text-zinc-500 mt-1">Himpunan Mahasiswa Informatika UNSIKA • 2024 – sekarang</p>
+                            <p class="mt-4 text-zinc-300 leading-relaxed">
+                                Mengelola website resmi himpunan serta membantu penyelenggaraan berbagai event internal jurusan.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black/80 py-10 text-center text-zinc-500 text-sm border-t border-zinc-800/50">
+        © 2026 Abdul Burhanudin • UTS PBW
+    </footer>
+
+</body>
+</html>

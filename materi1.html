@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdul Burhanudin | Pemrograman Web</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass {
+            background: rgba(30, 41, 59, 0.6);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+        }
+        .neon-glow {
+            box-shadow: 0 0 30px rgba(56, 189, 248, 0.25);
+        }
+        .card-hover:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 30px 60px -15px rgba(56, 189, 248, 0.4);
+            border-color: rgba(56, 189, 248, 0.7);
+        }
+        .screenshot {
+            max-height: 160px;
+            width: 100%;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-top: 16px;
+            border: 1px solid rgba(56, 189, 248, 0.25);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+        .multiple-img {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .multiple-img img {
+            max-height: 140px;
+            width: auto;
+            flex: 1 1 45%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-b from-zinc-950 via-zinc-900 to-zinc-950 text-zinc-100 min-h-screen">
+
+    <!-- NAVBAR -->
+    <nav class="sticky top-0 z-50 bg-zinc-950/80 backdrop-blur-md border-b border-zinc-800/50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html">
+                <img src="logo.png" alt="Logo Abdul Burhanudin" class="h-10 md:h-12 transition-transform hover:scale-105">
+            </a>
+            <div class="flex gap-8 md:gap-10 text-sm md:text-base font-medium">
+                <a href="index.html" class="hover:text-sky-400 transition-colors">Home</a>
+                <a href="about.html" class="hover:text-sky-400 transition-colors">About Me</a>
+                <a href="materi1.html" class="text-sky-400 font-semibold">Pemrograman Web</a>
+                <a href="kontak.html" class="hover:text-sky-400 transition-colors">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="max-w-6xl mx-auto px-6 py-16 md:py-24 text-center">
+        <h1 class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-sky-400 to-blue-500 bg-clip-text text-transparent mb-4">
+            Pemrograman Web
+        </h1>
+        <p class="text-xl text-zinc-400 max-w-3xl mx-auto">
+            Kumpulan latihan, proyek kecil, dan materi yang saya pelajari dari HTML/CSS hingga PHP & Database
+        </p>
+    </section>
+
+    <!-- CARDS GRID -->
+    <section class="max-w-7xl mx-auto px-6 pb-24">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Latihan 1 -->
+            <div class="glass rounded-3xl p-8 neon-glow card-hover transition-all duration-500 cursor-pointer">
+                <div class="text-7xl mb-6 text-center">📄</div>
+                <h3 class="text-2xl font-semibold text-sky-300 mb-3 text-center">Latihan 1</h3>
+                <p class="text-zinc-300 mb-6 text-center">Struktur HTML Dasar</p>
+                <a href="Latihan1/struktur.html" class="block text-center text-sky-400 hover:text-sky-300 font-medium">
+                    Lihat Detail →
+                </a>
+            </div>
+
+            <!-- Latihan 2 -->
+            <div class="glass rounded-3xl p-8 neon-glow card-hover transition-all duration-500 cursor-pointer">
+                <div class="text-7xl mb-6 text-center">🎨</div>
+                <h3 class="text-2xl font-semibold text-sky-300 mb-3 text-center">Latihan 2 (HTML & CSS)</h3>
+                <p class="text-zinc-300 mb-6 text-center">Halaman Home, About, Kontak dengan styling</p>
+                <a href="Latihan2/home.html" class="block text-center text-sky-400 hover:text-sky-300 font-medium">
+                    Lihat Detail →
+                </a>
+            </div>
+
+            <!-- Latihan 3 -->
+            <div class="glass rounded-3xl p-8 neon-glow card-hover transition-all duration-500 cursor-pointer">
+                <div class="text-7xl mb-6 text-center">⚡</div>
+                <h3 class="text-2xl font-semibold text-sky-300 mb-3 text-center">Latihan 3 (JS)</h3>
+                <p class="text-zinc-300 mb-4 text-center">Fibonacci & Kalkulator Sederhana</p>
+                <div class="flex flex-col gap-3 text-center">
+                    <a href="Latihan3/Fibonacci.html" class="text-sky-400 hover:text-sky-300">→ Fibonacci</a>
+                    <a href="Latihan3/Kalkulator.html" class="text-sky-400 hover:text-sky-300">→ Kalkulator</a>
+                </div>
+            </div>
+
+            <!-- Latihan 4 -->
+            <div class="glass rounded-3xl p-8 neon-glow card-hover transition-all duration-500 cursor-pointer">
+                <div class="text-7xl mb-6 text-center">🐘</div>
+                <h3 class="text-2xl font-semibold text-sky-300 mb-3 text-center">Latihan 4 (PHP Dasar)</h3>
+                <p class="text-zinc-300 mb-4 text-center">Dasar-dasar PHP</p>
+                <a href="Latihan4/burhan_latihan4.txt" class="block text-center text-sky-400 hover:text-sky-300 font-medium mb-4">
+                    Lihat Detail →
+                </a>
+                <img src="Latihan4/image.png" alt="Output Latihan 4" class="screenshot mx-auto">
+            </div>
+
+            <!-- Latihan 5 -->
+            <div class="glass rounded-3xl p-8 neon-glow card-hover transition-all duration-500 cursor-pointer">
+                <div class="text-7xl mb-6 text-center">🔀</div>
+                <h3 class="text-2xl font-semibold text-sky-300 mb-3 text-center">Latihan 5 (PHP)</h3>
+                <p class="text-zinc-300 mb-4 text-center">Percabangan & Fungsi: Pengecek & Hitung Usia</p>
+                <div class="flex flex-col gap-3 mb-6 text-center">
+                    <a href="Latihan5/pengecek.txt" class="text-sky-400 hover:text-sky-300">→ Pengecek Usia</a>
+                    <a href="Latihan5/usia.txt" class="text-sky-400 hover:text-sky-300">→ Hitung Usia</a>
+                </div>
+                <div class="multiple-img">
+                    <img src="Latihan5/imageusia.png" alt="Output Usia">
+                    <img src="Latihan5/image.png" alt="Output Latihan 5">
+                </div>
+            </div>
+
+            <!-- Latihan 6 -->
+            <div class="glass rounded-3xl p-8 neon-glow card-hover transition-all duration-500 cursor-pointer">
+                <div class="text-7xl mb-6 text-center">🔁</div>
+                <h3 class="text-2xl font-semibold text-sky-300 mb-3 text-center">Latihan 6 (PHP Lanjutan)</h3>
+                <p class="text-zinc-300 mb-4 text-center">Pengulangan (Loops)</p>
+                <a href="Latihan6/pengulangan.txt" class="block text-center text-sky-400 hover:text-sky-300 font-medium mb-4">
+                    Lihat Detail →
+                </a>
+                <img src="Latihan6/image.png" alt="Output Latihan 6" class="screenshot mx-auto">
+            </div>
+
+            <!-- Latihan 9 -->
+            <div class="glass rounded-3xl p-8 neon-glow card-hover transition-all duration-500 cursor-pointer">
+                <div class="text-7xl mb-6 text-center">📊</div>
+                <h3 class="text-2xl font-semibold text-sky-300 mb-3 text-center">Latihan 9 (Array PHP)</h3>
+                <p class="text-zinc-300 mb-4 text-center">Pengolahan Array Data Mahasiswa</p>
+                <a href="Latihan9/array.txt" class="block text-center text-sky-400 hover:text-sky-300 font-medium mb-4">
+                    Lihat Detail →
+                </a>
+                <img src="Latihan9/Mahasiswa.png" alt="Output Latihan 9" class="screenshot mx-auto">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black/80 py-10 text-center text-zinc-500 text-sm border-t border-zinc-800/50">
+        © 2026 Abdul Burhanudin • UTS PBW
+    </footer>
+
+</body>
+</html>
